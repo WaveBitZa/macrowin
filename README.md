@@ -23,7 +23,11 @@ A macro is a trigger and a few steps. The trigger can be a hotkey, a short word 
 opening, a USB drive, a game controller button or your voice. The steps press keys, type text, click, open apps and
 websites, move windows, read the screen, work with files and send email.
 
-![A macro in MacroWin: a hotkey opens Outlook and Excel, waits for Excel, puts them side by side and shows a notification](images/graph.webp)
+![Click steps together: a macro on MacroWin's graph where Ctrl+Alt+M opens Teams, mutes the microphone and shows the notification "Ready for the meeting"](images/graph.png)
+
+![Or read it as a plain list: the same macro as one step per line, with the switch between Graph and List](images/list.png)
+
+![Or just say what you want: the built-in AI's checked plan for a macro that reads an article in Chrome out loud on F9, beside what was typed](images/ai.png)
 
 ## What you can do with it
 
@@ -42,18 +46,11 @@ websites, move windows, read the screen, work with files and send email.
   changes that you confirm in MacroWin ([how it works](https://github.com/WaveBitZa/macrowin-mcp)).
 - **Coming from MacroWin Classic?** [Bring your macros along](https://macrowin.org/docs/guides/import-from-macrowin-classic).
 
-<table>
-  <tr>
-    <td width="50%"><img src="images/list.webp" alt="The same macro as a plain list: when Ctrl+Alt+W is pressed, open Outlook and Excel, snap both windows and show a notification"></td>
-    <td width="50%"><img src="images/ai-builder.webp" alt="Build a macro with AI: the AI's plan for a macro that types an email signature, checked and waiting for you"></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="images/controller.webp" alt="A game controller button presses a key in Discord and shows a notification"></td>
-    <td width="50%"><img src="images/ai-apps.webp" alt="A macro proposed by Claude, waiting for you to confirm or decline it in MacroWin"></td>
-  </tr>
-</table>
+![Start it your way: a hotkey, a voice command and the camera turning on all start the same macro, which mutes the microphone and shows a notification](images/triggers.png)
 
-![Your own control panel on top of a spreadsheet: mode buttons, switches, a volume slider and buttons for meetings](images/panel.png)
+![Your AI apps can help too: Claude suggests a macro that mutes the microphone, and it waits in MacroWin for you to confirm or decline it](images/apps.png)
+
+![Make your own control panel: mode buttons, switches, a volume slider and buttons for meetings on top of a spreadsheet](images/panel.png)
 
 ## Download
 
