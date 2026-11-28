@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://macrowin.org"><img src="images/banner.png" alt="MacroWin: Windows automation you can see, step through and trust" width="820"></a>
+  <a href="https://macrowin.org"><img src="images/banner.png" alt="MacroWin: Macros for everything you do twice. Ctrl+Alt+M opens Teams, mutes the microphone and sets Slack to In a meeting." width="820"></a>
 </p>
 
 <p align="center">
