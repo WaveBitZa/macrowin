@@ -31,7 +31,7 @@ Press the hotkey and watch it work: each step lights up as MacroWin does it.
 
 Or just say what you want. The built-in AI builds the macro and checks it before anything runs.
 
-<p align="center"><img src="images/ai.webp" width="720" alt="Typing 'When I press F9 in Chrome, read the article on the page out loud.' into Build a macro with AI: it plans, writes the steps Hotkey, Use Open Tab, Read Web Element and Speak Text, checks them and shows the checked plan"></p>
+<p align="center"><img src="images/ai.webp" width="100%" alt="Typing 'When I press F9 in Chrome, read the article on the page out loud.' into Build a macro with AI: it plans, writes the steps Hotkey, Use Open Tab, Read Web Element and Speak Text, checks them and shows the checked plan"></p>
 
 ## What you can do with it
 
