@@ -23,11 +23,15 @@ A macro is a trigger and a few steps. The trigger can be a hotkey, a short word 
 opening, a USB drive, a game controller button or your voice. The steps press keys, type text, click, open apps and
 websites, move windows, read the screen, work with files and send email.
 
-![Click steps together: a macro on MacroWin's graph where Ctrl+Alt+M opens Teams, mutes the microphone and shows the notification "Ready for the meeting"](images/graph.png)
+Press the hotkey and watch it work: each step lights up as MacroWin does it.
+
+![A macro running on MacroWin's graph: the Hotkey step, Launch App (Teams), Microphone Mute and Show Notification light up one after another, then Windows shows the notification "Ready for the meeting"](images/run.webp)
 
 ![Or read it as a plain list: the same macro as one step per line, with the switch between Graph and List](images/list.png)
 
-![Or just say what you want: the built-in AI's checked plan for a macro that reads an article in Chrome out loud on F9, beside what was typed](images/ai.png)
+Or just say what you want. The built-in AI builds the macro and checks it before anything runs.
+
+<p align="center"><img src="images/ai.webp" width="720" alt="Typing 'When I press F9 in Chrome, read the article on the page out loud.' into Build a macro with AI: it plans, writes the steps Hotkey, Use Open Tab, Read Web Element and Speak Text, checks them and shows the checked plan"></p>
 
 ## What you can do with it
 
@@ -37,6 +41,8 @@ websites, move windows, read the screen, work with files and send email.
 - **Test before you trust it.** Try one step on its own, step through a whole macro, and see why one did or didn't
   run.
 - **Make your own control panel.** Buttons, switches and sliders that stay on top of your apps.
+- **Put a pill on your screen.** A small button at the edge of the screen. Click it, or drop files on it to run a
+  macro on them.
 - **Keep work and play apart.** Profiles and modes switch your macros by the app in front, so a key can do one
   thing in Excel and another in a game.
 - **Work with websites and apps.** Click a button by what it is, not by where it happens to be on the screen.
@@ -45,6 +51,8 @@ websites, move windows, read the screen, work with files and send email.
 - **Let your AI apps help.** Claude, ChatGPT, Cursor and other apps that speak MCP can read your macros and propose
   changes that you confirm in MacroWin ([how it works](https://github.com/WaveBitZa/macrowin-mcp)).
 - **Coming from MacroWin Classic?** [Bring your macros along](https://macrowin.org/docs/guides/import-from-macrowin-classic).
+
+![Three pictures dragged from the desktop onto a pill at the top of the screen: it grows to say "Drop to run Resize pictures", they're dropped, and it says "3 pictures resized"](images/pill.webp)
 
 ![Start it your way: a hotkey, a voice command and the camera turning on all start the same macro, which mutes the microphone and shows a notification](images/triggers.png)
 
