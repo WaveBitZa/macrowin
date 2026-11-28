@@ -27,7 +27,9 @@ Press the hotkey and watch it work: each step lights up as MacroWin does it.
 
 ![A macro running on MacroWin's graph: the Hotkey step, Launch App (Teams), Microphone Mute and Show Notification light up one after another, then Windows shows the notification "Ready for the meeting"](images/run.webp)
 
-![Or read it as a plain list: the same macro as one step per line, with the switch between Graph and List](images/list.png)
+Or read the same macro as a plain list, one step per line.
+
+![MacroWin's window in the List view: the macro "Get ready for a meeting" reads When Ctrl+Alt+M is pressed, Open teams.exe, Mute the microphone, Show the notification "Your mic is muted."](images/list.png)
 
 Or just say what you want. The built-in AI builds the macro and checks it before anything runs.
 
@@ -54,11 +56,17 @@ Or just say what you want. The built-in AI builds the macro and checks it before
 
 ![Three pictures dragged from the desktop onto a pill at the top of the screen: it grows to say "Drop to run Resize pictures", they're dropped, and it says "3 pictures resized"](images/pill.webp)
 
-![Start it your way: a hotkey, a voice command and the camera turning on all start the same macro, which mutes the microphone and shows a notification](images/triggers.png)
+One macro can start in several ways. Here a hotkey, a voice command and the camera turning on all mute the microphone.
 
-![Your AI apps can help too: Claude suggests a macro that mutes the microphone, and it waits in MacroWin for you to confirm or decline it](images/apps.png)
+![A close-up of MacroWin's graph: Hotkey (Ctrl+Alt+M), Voice Command ("mute me") and Camera In Use are wired into one Microphone Mute step](images/triggers.png)
 
-![Make your own control panel: mode buttons, switches, a volume slider and buttons for meetings on top of a spreadsheet](images/panel.png)
+Your AI apps can help too. Claude suggests a macro, and it waits in MacroWin until you confirm it.
+
+![A Windows desktop: in Claude, "Make me a shortcut that mutes my mic in meetings"; behind it, MacroWin's Assistant tab shows the proposed macro "Mute the meeting" with Decline and Confirm](images/apps.png)
+
+Make your own control panel. It stays on top of the app you're working in.
+
+![The Quick controls panel, with mode buttons, switches, a volume slider and meeting buttons, floating over a spreadsheet of sales figures](images/panel.png)
 
 ## Download
 
