@@ -48,6 +48,8 @@ Or just say what you want. The built-in AI builds the macro and checks it before
 - **Keep work and play apart.** Profiles and modes switch your macros by the app in front, so a key can do one
   thing in Excel and another in a game.
 - **Work with websites and apps.** Click a button by what it is, not by where it happens to be on the screen.
+- **Move and type the way you do.** Record your own mouse moves and typing once, and macros use them instead of
+  jumping and pasting.
 - **Use what others made.** The [Macro Hub](https://macrowin.org/hub) has ready-made macros. They arrive switched off
   until you approve them.
 - **Let your AI apps help.** Claude, ChatGPT, Cursor and other apps that speak MCP can read your macros and propose
@@ -93,12 +95,12 @@ MacroWin is free to use, and you don't need an account. Free gives you 3 macros 
 started by a hotkey, a mouse button, a word you type or a schedule, with the basic steps: keys, typing, clicks, waits,
 apps and messages.
 
-**Pro** is a license you pay for once. It opens every trigger and nearly 300 steps, the AI builder and assistant,
+**Pro** is a license you pay for once. It opens every trigger and 390+ steps, the AI builder and assistant,
 websites and apps, reading the screen, your own panels, modes, voice and the recorder. You can try all of it free for
 14 days, starting whenever you press Start free trial.
 
 **MacroWin Cloud** is an optional subscription on top: your macros synced between PCs, encrypted backups, remote
-control from your phone, webhooks and AI included.
+control from your phone, webhooks from the internet and AI included.
 
 Prices are on [macrowin.org/pricing](https://macrowin.org/pricing).
 
