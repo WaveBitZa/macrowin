@@ -48,6 +48,8 @@ Or just say what you want. The built-in AI builds the macro and checks it before
 - **Keep work and play apart.** Profiles and modes switch your macros by the app in front, so a key can do one
   thing in Excel and another in a game.
 - **Work with websites and apps.** Click a button by what it is, not by where it happens to be on the screen.
+- **Have it read aloud.** Text to Speech reads text in a natural voice that runs on your PC, with voices to choose
+  from.
 - **Move and type the way you do.** Record your own mouse moves and typing once, and macros use them instead of
   jumping and pasting.
 - **Use what others made.** The [Macro Hub](https://macrowin.org/hub) has ready-made macros. They arrive switched off
@@ -95,7 +97,7 @@ MacroWin is free to use, and you don't need an account. Free gives you 3 macros 
 started by a hotkey, a mouse button, a word you type or a schedule, with the basic steps: keys, typing, clicks, waits,
 apps and messages.
 
-**Pro** is a license you pay for once. It opens every trigger and 390+ steps, the AI builder and assistant,
+**Pro** is a license you pay for once. It opens every trigger and 320+ steps, the AI builder and assistant,
 websites and apps, reading the screen, your own panels, modes, voice and the recorder. You can try all of it free for
 14 days, starting whenever you press Start free trial.
 
@@ -116,8 +118,8 @@ Prices are on [macrowin.org/pricing](https://macrowin.org/pricing).
 ## About this repository
 
 This repository holds MacroWin's release files only: the installers, the update packages MacroWin downloads, and the
-files it fetches when you turn a feature on (the speech model for voice commands and the database drivers). The source
-code is private.
+files it fetches when you turn a feature on (the speech models for voice commands and Text to Speech, and the
+database drivers). The source code is private.
 
 MacroWin © 2026 WaveBit (Pty) Ltd. All rights reserved; see the license terms at
 [macrowin.org/legal/terms](https://macrowin.org/legal/terms).
