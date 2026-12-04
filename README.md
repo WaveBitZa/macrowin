@@ -111,6 +111,7 @@ Prices are on [macrowin.org/pricing](https://macrowin.org/pricing).
 - [Docs and guides](https://macrowin.org/docs): getting started, every trigger and step, and fixes for common problems
 - [Report a bug or suggest an idea](https://macrowin.org/issues): issues are switched off here, so everything lands in
   one place
+- [Discord](https://macrowin.org/discord): ask questions, share macros and hear about updates first
 - [Changelog](https://macrowin.org/changelog): what changed in each version
 - [Privacy](https://macrowin.org/legal/privacy), [terms](https://macrowin.org/legal/terms) and
   [third-party notices](https://macrowin.org/notices)
