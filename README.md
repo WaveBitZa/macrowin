@@ -25,7 +25,7 @@ websites, move windows, read the screen, work with files and send email.
 
 Press the hotkey and watch it work: each step lights up as MacroWin does it.
 
-![A macro running on MacroWin's graph: the Hotkey step, Launch App (Teams), Microphone Mute and Show Notification light up one after another, then Windows shows the notification "Ready for the meeting"](images/run.webp)
+![A macro running on MacroWin's graph: the Hotkey step, Launch App (Teams), Microphone Mute and Show Notification light up one after another along green wires, then Windows shows the notification "Ready for the meeting"](images/run.webp)
 
 Or read the same macro as a plain list, one step per line.
 
