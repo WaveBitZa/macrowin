@@ -56,6 +56,8 @@ Or just say what you want. The built-in AI builds the macro and checks it before
   until you approve them.
 - **Let your AI apps help.** Claude, ChatGPT, Cursor and other apps that speak MCP can read your macros and propose
   changes that you confirm in MacroWin ([how it works](https://github.com/WaveBitZa/macrowin-mcp)).
+- **Coming from another macro app?** Bring your macros from AutoHotkey, VoiceAttack, Jitbit Macro Recorder, Razer
+  Synapse, Logitech G HUB, Macro Express, Pulover's Macro Creator, AutoIt or TinyTask. You see what comes over first.
 - **Coming from MacroWin Classic?** [Bring your macros along](https://macrowin.org/docs/guides/import-from-macrowin-classic).
 
 ![Three pictures dragged from the desktop onto a pill at the top of the screen: it grows to say "Drop to run Resize pictures", they're dropped, and it says "3 pictures resized"](images/pill.webp)
