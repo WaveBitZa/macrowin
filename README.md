@@ -80,7 +80,7 @@ Make your own control panel. It stays on top of the app you're working in.
   small installer. It downloads the latest version while it installs.
 - **The offline installer** (`MacroWin-<version>-Setup.exe`) has everything inside, for a PC without the internet.
   It's on the [latest release](https://github.com/WaveBitZa/macrowin/releases/latest).
-- Or get it from [macrowin.org/download](https://macrowin.org/download). MacroWin is coming to Steam soon.
+- Or get it from [macrowin.org/download](https://macrowin.org/download). MacroWin is coming to Steam: [add it to your wishlist](https://store.steampowered.com/app/5643920/MacroWin_2/).
 
 Windows may check with you before the installer runs, because it hasn't seen it often yet: click **More info**, then
 **Run anyway**. Each release lists the SHA-256 of its files, so you can check what you downloaded.
