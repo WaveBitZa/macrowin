@@ -47,6 +47,8 @@ Or just say what you want. The built-in AI builds the macro and checks it before
   macro on them.
 - **Keep work and play apart.** Profiles and modes switch your macros by the app in front, so a key can do one
   thing in Excel and another in a game.
+- **Give a second keyboard or mouse its own job.** A hotkey or mouse button can listen to one keyboard or mouse only,
+  so a macro pad's keys run macros while your main keyboard types as usual.
 - **Work with websites and apps.** Click a button by what it is, not by where it happens to be on the screen.
 - **Have it read aloud.** Text to Speech reads text in a natural voice that runs on your PC, with voices to choose
   from.
