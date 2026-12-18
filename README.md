@@ -20,7 +20,7 @@ MacroWin turns the things you do over and over on Windows into one key press. Yo
 what it does, and MacroWin does the work. No code needed.
 
 A macro is a trigger and a few steps. The trigger can be a hotkey, a short word you type, a time of day, an app
-opening, a USB drive, a game controller button or your voice. The steps press keys, type text, click, open apps and
+opening, a USB drive, a game controller button, your voice or your webcam. The steps press keys, type text, click, open apps and
 websites, move windows, read the screen, work with files and send email.
 
 Press the hotkey and watch it work: each step lights up as MacroWin does it.
@@ -50,6 +50,8 @@ Or just say what you want. The built-in AI builds the macro and checks it before
 - **Give a second keyboard or mouse its own job.** A hotkey or mouse button can listen to one keyboard or mouse only,
   so a macro pad's keys run macros while your main keyboard types as usual.
 - **Work with websites and apps.** Click a button by what it is, not by where it happens to be on the screen.
+- **Let your webcam start it.** Teach MacroWin something you do, like raising a hand or nodding, and a macro starts
+  when the camera sees it. It can also tell when someone you recorded sits down at the PC or walks away.
 - **Have it read aloud.** Text to Speech reads text in a natural voice that runs on your PC, with voices to choose
   from.
 - **Move and type the way you do.** Record your own mouse moves and typing once, and macros use them instead of
@@ -102,7 +104,7 @@ started by a hotkey, a mouse button, a word you type or a schedule, with the bas
 apps and messages.
 
 **Pro** is a license you pay for once. It opens every trigger and 320+ steps, the AI builder and assistant,
-websites and apps, reading the screen, your own panels, modes, voice and the recorder. You can try all of it free for
+websites and apps, reading the screen, your own panels, modes, voice, the camera and the recorder. You can try all of it free for
 14 days, starting whenever you press Start free trial.
 
 **MacroWin Cloud** is an optional subscription on top: your macros synced between PCs, encrypted backups, remote
@@ -123,8 +125,8 @@ Prices are on [macrowin.org/pricing](https://macrowin.org/pricing).
 ## About this repository
 
 This repository holds MacroWin's release files only: the installers, the update packages MacroWin downloads, and the
-files it fetches when you turn a feature on (the speech models for voice commands and Text to Speech, and the
-database drivers). The source code is private.
+files it fetches when you turn a feature on (the speech models for voice commands and Text to Speech, the camera
+models, and the database drivers). The source code is private.
 
 MacroWin © 2026 WaveBit (Pty) Ltd. All rights reserved; see the license terms at
 [macrowin.org/legal/terms](https://macrowin.org/legal/terms).
