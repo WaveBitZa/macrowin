@@ -52,6 +52,7 @@ Or just say what you want. The built-in AI builds the macro and checks it before
 - **Work with websites and apps.** Click a button by what it is, not by where it happens to be on the screen.
 - **Let your webcam start it.** Teach MacroWin something you do, like raising a hand or nodding, and a macro starts
   when the camera sees it. It can also tell when someone you recorded sits down at the PC or walks away.
+- **Unlock your PC when you sit down.** A macro can unlock Windows when it's locked, started by your camera, your phone or a webhook. You save your Windows password once, and it stays encrypted on your PC.
 - **Have it read aloud.** Text to Speech reads text in a natural voice that runs on your PC, with voices to choose
   from.
 - **Move and type the way you do.** Record your own mouse moves and typing once, and macros use them instead of
