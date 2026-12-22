@@ -61,6 +61,8 @@ Or just say what you want. The built-in AI builds the macro and checks it before
   until you approve them.
 - **Let your AI apps help.** Claude, ChatGPT, Cursor and other apps that speak MCP can read your macros and propose
   changes that you confirm in MacroWin ([how it works](https://github.com/WaveBitZa/macrowin-mcp)).
+- **You decide what the AI may do.** For each kind of thing, choose Deny, Ask or Accept, for the built-in assistant
+  and your AI apps alike. An AI never sees your passwords.
 - **Coming from another macro app?** Bring your macros from AutoHotkey, VoiceAttack, Jitbit Macro Recorder, Razer
   Synapse, Logitech G HUB, Macro Express, Pulover's Macro Creator, AutoIt or TinyTask. You see what comes over first.
 - **Coming from MacroWin Classic?** [Bring your macros along](https://macrowin.org/docs/guides/import-from-macrowin-classic).
@@ -71,7 +73,8 @@ One macro can start in several ways. Here a hotkey, a voice command and the came
 
 ![A close-up of MacroWin's graph: Hotkey (Ctrl+Alt+M), Voice Command ("mute me") and Camera In Use are wired into one Microphone Mute step](images/triggers.png)
 
-Your AI apps can help too. Claude suggests a macro, and it waits in MacroWin until you confirm it.
+Your AI apps can help too. Claude suggests a macro, and it waits in MacroWin until you confirm it, unless you set
+it to Accept.
 
 ![A Windows desktop: in Claude, "Make me a shortcut that mutes my mic in meetings"; behind it, MacroWin's Assistant tab shows the proposed macro "Mute the meeting" with Decline and Confirm](images/apps.png)
 
